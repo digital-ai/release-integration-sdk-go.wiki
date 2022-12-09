@@ -1,0 +1,1 @@
+## How to test local wrapper changes in plugin projects
