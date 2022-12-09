@@ -1,4 +1,4 @@
-## Importing wrapper package in plugin repositories
+## Importing wrapper package in plugin projects
 
 1. Add to .gitconfig
    * with SSH key as the authentication method:
