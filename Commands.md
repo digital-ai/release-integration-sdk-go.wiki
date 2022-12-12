@@ -17,10 +17,10 @@ error if input command is improperly defined.
 The `CommandExecutor` interface is part of the command definition and each individual command must implement one.
 
 ## Defining commands
-Each command needs to have:
+Each command should have:
 * Command definition in `synthetic.xml`
 * Go struct representing the command
-* Must implement the `CommandExecutor` interface
+* Implement the `CommandExecutor` interface
 
 ### Command definition
 Command is a CI defined in synthetic.xml that extends the `xlrelease.ContainerTask`.
