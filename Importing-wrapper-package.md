@@ -1,4 +1,5 @@
 # Importing wrapper package in plugin projects
+Follow this steps to be able to download this private go package in your projects.
 
 ## Configure .gitconfig
 with SSH key as the authentication method:
