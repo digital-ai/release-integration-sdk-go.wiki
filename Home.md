@@ -13,3 +13,7 @@ Here you can find internal documentation about the go remote runner wrapper.
 - [Testing local changes](Testing-local-changes)
 - [Debugging projects in IntelliJ IDEA](Debugging-projects-in-IntelliJ-IDEA)
 - [Integrating with GitHub Actions](Integrating-with-GitHub-Actions)
+
+## Reference projects that use the wrapper
+- [xlr-k8s-remote-integration](https://github.com/xebialabs/xlr-k8s-remote-integration)
+- [xlr-argocd-remote-integration](https://github.com/xebialabs/xlr-argocd-remote-integration)
