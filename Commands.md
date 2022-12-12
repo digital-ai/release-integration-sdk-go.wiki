@@ -11,8 +11,8 @@ type CommandFactory interface {
 ```
 It has a single method `InitCommand()` that needs to be implemented.
 The input is `CommandType`, which is just a string.
-The function returns an instance of `CommandExecutor` interface for provided `CommandType` or an
-error if input command is improperly defined.
+The function returns an instance of the `CommandExecutor` interface for provided `CommandType` or an
+error if the input command is improperly defined.
 
 The `CommandExecutor` interface is part of the command definition and each individual command must implement one.
 
@@ -64,12 +64,12 @@ type CommandExecutor interface {
 }
 ```
 It has one method `FetchResult()`, this is where the command execution logic is defined. 
-The return type is raw json message, a bool telling if the output of this command should be masked, and error.
+The return type is a raw json message, a bool telling if the output of this command should be masked, and an error.
 
 
 ## Executing commands
 After defining the command factory and the command executors, then the commands can be executed.
-They first need to be deserialized using function `DeserializeCommand()`
+They first need to be deserialized using the function `DeserializeCommand()` from the `command` package.
 ```
 func DeserializeCommand(factory CommandFactory, taskContext task.TaskContext) (CommandExecutor, error)
 ```
