@@ -1,4 +1,3 @@
-# Commands
 Go-remote-runner-wrapper provides the possibility to create executable commands that extend
 `xlrelease.ContainerTask` following the command pattern.
 
