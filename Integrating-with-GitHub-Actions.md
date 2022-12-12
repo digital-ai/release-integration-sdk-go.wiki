@@ -1,4 +1,5 @@
 # Using wrapper with GitHub actions in plugin repositories
+Follow these instructions to setup the wrapper package with GitHub Actions. 
 
 ## Setup a personal access token
 Setup a GitHub personal access token with repo access.
