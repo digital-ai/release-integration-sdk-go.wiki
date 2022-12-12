@@ -1,4 +1,5 @@
 # How to debug plugins that use the wrapper
+Follow these instructions to be able to run and debug wrapper and plugin projects locally from IntelliJ IDEA.
 
 ## Create the input file
 Create an input.json file that maps your task properties from synthetic.xml.
