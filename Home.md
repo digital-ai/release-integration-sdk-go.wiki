@@ -1,1 +1,15 @@
-Welcome to the go-remote-runner-wrapper wiki!
+# Welcome to the go-remote-runner-wrapper wiki!
+
+Here you can find internal documentation about the go remote runner wrapper.
+
+## Importing
+- [Importing wrapper package](Importing-wrapper-package)
+
+## Features
+- [Commands](Commands)
+- [Runner](Runner)
+
+## Development
+- [Testing local changes](Testing-local-changes)
+- [Debugging projects in IntelliJ IDEA](Debugging-projects-in-IntelliJ-IDEA)
+- [Integrating with GitHub Actions](Integrating-with-GitHub-Actions)
