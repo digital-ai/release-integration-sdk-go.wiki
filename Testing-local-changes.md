@@ -1,4 +1,5 @@
 # Testing local wrapper changes in plugin projects
+Follow this instructions to quickly test the local development version of go-remote-runner-wrapper with plugin projects.
 
 ## Editing go.mod file
 Use the go mod edit command to edit the `github.com/xebialabs/go-remote-runner-wrapper`
