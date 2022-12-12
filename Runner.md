@@ -1,3 +1,5 @@
+The go-remote-runner-wrapper `runner` package provides task execution functionality.
+
 ## Executor
 To be able to execute commands with go-remote-runner-wrapper, 
 the wrapper's runner package provides the `Execute` function.
