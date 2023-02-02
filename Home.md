@@ -17,3 +17,4 @@ Here you can find internal documentation about the go remote runner wrapper.
 ## Reference projects that use the wrapper
 - [xlr-k8s-remote-integration](https://github.com/xebialabs/xlr-k8s-remote-integration)
 - [xlr-argocd-remote-integration](https://github.com/xebialabs/xlr-argocd-remote-integration)
+- [xlr-xld-remote-integration](https://github.com/xebialabs/xlr-xld-remote-integration)
