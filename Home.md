@@ -8,6 +8,7 @@ Here you can find internal documentation about the go remote runner wrapper.
 ## Features
 - [Commands](Commands)
 - [Runner](Runner)
+- [Mask sensitive log data](Mask-sensitive-log-data)
 
 ## Development
 - [Testing local changes](Testing-local-changes)
