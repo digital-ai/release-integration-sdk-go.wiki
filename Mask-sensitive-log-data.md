@@ -2,7 +2,7 @@ Wrapper enables masking sensitive data in logs.
 
 All task input properties with `password: true` values are masked in logs, replacing them with `********`.
 
-Masking is implemented using `LogFilter` from `klog`.
+Masking is implemented using `LogFilter` from `k8s.io/klog/v2`.
 
 Filtering is done for formatted and structured log outputs.
 
