@@ -26,9 +26,6 @@ Each command should have:
 Command is a CI defined in synthetic.xml that extends the `xlrelease.ContainerTask`.
 ```
 <type type="container.ExampleCommand" extends="xlrelease.ContainerTask">
-    <!-- required capabilities required by all of the tasks-->
-    <property name="defaultRequiredCapabilities" default="container" required="true" kind="set_of_string" hidden="true" transient="true"/>
-
     <!-- task UI properties -->
     <property name="iconLocation" default="k8s/kubectl-logo-small.png" hidden="true"/>
 
