@@ -7,9 +7,6 @@ Create an input.json file that maps your task properties from synthetic.xml.
 For example, if the task is defined in synthetic as
 ```
 <type type="container.HelloTask" extends="xlrelease.ContainerTask">
-    <!-- required capabilities required by all of the tasks-->
-    <property name="defaultRequiredCapabilities" default="container" required="true" kind="set_of_string" hidden="true" transient="true"/>
-
     <!-- task UI properties -->
     <property name="iconLocation" default="k8s/kubectl-logo-small.png" hidden="true"/>
 
