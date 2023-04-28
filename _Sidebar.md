@@ -1,4 +1,4 @@
-# Go Remote Runner Wrapper Wiki
+# Release integration SDK Go Wiki
 
 ## Importing
 - [Importing wrapper package](Importing-wrapper-package)
