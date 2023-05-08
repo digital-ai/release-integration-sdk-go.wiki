@@ -1,7 +1,7 @@
 # Release integration SDK Go Wiki
 
 ## Importing
-- [Importing SDK package](Importing-SDK-package)
+- [Importing SDK module](Importing-SDK-module)
 
 ## Features
 - [Commands](Commands)
