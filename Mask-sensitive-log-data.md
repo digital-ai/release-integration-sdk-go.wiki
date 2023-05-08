@@ -1,4 +1,4 @@
-Wrapper enables masking sensitive data in logs.
+SDK enables masking sensitive data in logs.
 
 All task input properties with `password: true` values are masked in logs, replacing them with `********`.
 
@@ -14,6 +14,6 @@ Examples:
 With plain log (without formatting and structuring) secrets will not be masked. Example:
 - `klog.Info("my password is %s", passwordProperty.Value`) -> output is `my password is P@$$w0rd`
 
-Logger can be tested from everywhere where `go-remote-runner-wrapper` module is imported.
+Logger can be tested from everywhere where `release-integration-sdk-go` module is imported.
 
 **It is necessary to import	`"k8s.io/klog/v2"` (be careful and don't import `"k8s.io/klog"`)**
