@@ -1,5 +1,5 @@
-# Using wrapper with GitHub actions in plugin repositories
-Follow these instructions to setup the wrapper package with GitHub Actions. 
+# Using SDK with GitHub actions in plugin repositories
+Follow these instructions to setup the SDK package with GitHub Actions. 
 
 ## Setup personal access token
 Setup a GitHub personal access token with repo access.
@@ -19,7 +19,7 @@ jobs:
     name: Build Plugins
     runs-on: ubuntu-latest
     env:
-      GOPRIVATE: github.com/xebialabs/go-remote-runner-wrapper
+      GOPRIVATE: github.com/digital-ai/release-integration-sdk-go
       GH_ACCESS_TOKEN: ${{ secrets.GH_ACCESS_TOKEN }}
       GH_USER_NAME: ${{ github.actor }}
     permissions:
@@ -32,4 +32,4 @@ jobs:
 ```
 
 ## Examples
-For workflow examples see [xlr-k8s-remote-integration](https://github.com/xebialabs/xlr-k8s-remote-integration/blob/master/.github/workflows/build.yml) and [xlr-argocd-remote-integration](https://github.com/xebialabs/xlr-argocd-remote-integration/blob/master/.github/workflows/build.yml) project workflows.
+For workflow examples see [release-k8s-integration](https://github.com/digital-ai/release-k8s-integration/blob/master/.github/workflows/build.yml) and [release-argocd-integration](https://github.com/digital-ai/release-argocd-integration/blob/master/.github/workflows/build.yml) project workflows.
