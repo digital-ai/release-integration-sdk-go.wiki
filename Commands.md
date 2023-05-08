@@ -1,8 +1,8 @@
-Go-remote-runner-wrapper provides the possibility to create executable commands that extend
+Release-integration-sdk-go provides the possibility to create executable commands that extend
 `xlrelease.ContainerTask` following the command pattern.
 
 ## Command factory
-To be able to deserialize commands to be executable with go-remote-runner-wrapper, 
+To be able to deserialize commands to be executable with release-integration-sdk-go, 
 the `CommandFactory` interface must be implemented.
 ```
 type CommandFactory interface {
