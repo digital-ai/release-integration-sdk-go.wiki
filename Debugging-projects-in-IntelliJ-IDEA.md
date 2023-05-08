@@ -1,5 +1,5 @@
-# How to debug plugins that use the wrapper
-Follow these instructions to be able to run and debug wrapper and plugin projects locally from IntelliJ IDEA.
+# How to debug plugins that use the SDK
+Follow these instructions to be able to run and debug SDK and plugin projects locally from IntelliJ IDEA.
 
 ## Create the input file
 Create an input.json file that maps your task properties from synthetic.xml.
@@ -41,7 +41,7 @@ then input.json should at least contain
 Create an empty output.json file in the location where you want to store the task result.
 
 ## IntelliJ run configuration
-The wrapper uses INPUT_LOCATION and OUTPUT_LOCATION environment variables as locations to deserialize input and deserialize output. In the plugin project set up IntelliJ run configuration with INPUT_LOCATION and OUTPUT_LOCATION environment variables pointing to input.json and output.json files respectively.
+The SDK uses INPUT_LOCATION and OUTPUT_LOCATION environment variables as locations to deserialize input and deserialize output. In the plugin project set up IntelliJ run configuration with INPUT_LOCATION and OUTPUT_LOCATION environment variables pointing to input.json and output.json files respectively.
 
 ![intellij-run-configuration](https://user-images.githubusercontent.com/58340093/206668104-fdc56f36-8472-4f14-9db7-545bd3e700f3.png)
 
