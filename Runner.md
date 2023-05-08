@@ -1,17 +1,17 @@
-The go-remote-runner-wrapper `runner` package provides task execution functionality.
+The release-integration-sdk-go `runner` package provides task execution functionality.
 
 ## Executor
-To be able to execute commands with go-remote-runner-wrapper, 
-the wrapper's runner package provides the `Execute` function.
+To be able to execute commands with release-integration-sdk-go, 
+the SDK's runner package provides the `Execute` function.
 
 The `Execute` function is defined as 
 ```
 func Execute(pluginVersion string, buildDate string, run runFn)
 ```
-and is the main method that should be called in main.go from projects that use the go-remote-runner-wrapper.
+and is the main method that should be called in main.go from projects that use the release-integration-sdk-go.
 
 Its job is to deserialize the task input properties, execute the `run` function 
-(this is what the developers should provide in projects that use the wrapper), and serialize the
+(this is what the developers should provide in projects that use the SDK), and serialize the
 execution result.
 
 ## Run function
@@ -24,7 +24,7 @@ The input is `task.InputContext` which are input properties of the CIs that exte
 
 After executing the task logic, the return type of execution result should be of type map[string]interface{}.
 The `runFn` returns the execution result as a key-value map or an error. 
-The wrapper has some helper methods in the `command` package to help create the execution result map.
+The SDK has some helper methods in the `command` package to help create the execution result map.
 
 - To create execution result map from a raw json map, the `MakeSuccessCommandExecutionResultMap` function can be used.
     ```
