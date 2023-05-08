@@ -3,7 +3,7 @@
 Here you can find internal documentation about the go release integration SDK.
 
 ## Importing
-- [Importing SDK package](Importing-SDK-package)
+- [Importing SDK module](Importing-SDK-module)
 
 ## Features
 - [Commands](Commands)
