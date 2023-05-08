@@ -1,9 +1,9 @@
-# Welcome to the go-remote-runner-wrapper wiki!
+# Welcome to the release-integration-sdk-go wiki!
 
-Here you can find internal documentation about the go remote runner wrapper.
+Here you can find internal documentation about the go release integration SDK.
 
 ## Importing
-- [Importing wrapper package](Importing-wrapper-package)
+- [Importing SDK package](Importing-SDK-package)
 
 ## Features
 - [Commands](Commands)
@@ -16,6 +16,6 @@ Here you can find internal documentation about the go remote runner wrapper.
 - [Integrating with GitHub Actions](Integrating-with-GitHub-Actions)
 
 ## Reference projects that use the wrapper
-- [xlr-k8s-remote-integration](https://github.com/xebialabs/xlr-k8s-remote-integration)
-- [xlr-argocd-remote-integration](https://github.com/xebialabs/xlr-argocd-remote-integration)
-- [xlr-xld-remote-integration](https://github.com/xebialabs/xlr-xld-remote-integration)
+- [release-k8s-integration](https://github.com/digital-ai/release-k8s-integration)
+- [release-argocd-integration](https://github.com/digital-ai/release-argocd-integration)
+- [release-deploy-integration](https://github.com/digital-ai/release-deploy-integration)
