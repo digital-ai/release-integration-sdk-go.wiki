@@ -1,5 +1,5 @@
-# Importing SDK package in plugin projects
-Follow this steps to be able to download this private go package in your projects.
+# Importing SDK module in plugin projects
+Follow this steps to be able to download this private go module in your projects.
 
 ## Configure .gitconfig
 with SSH key as the authentication method:
@@ -17,7 +17,7 @@ Set the GOPRIVATE environment variable to tell Go that this Go module is private
 go env -w GOPRIVATE="github.com/digital-ai/release-integration-sdk-go"
 ```
 
-## Add package to go.mod
+## Add module to go.mod
 ```
 require (
     github.com/digital-ai/release-integration-sdk-go v0.x.x
