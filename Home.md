@@ -13,9 +13,9 @@ Here you can find internal documentation about the go release integration SDK.
 ## Development
 - [Testing local changes](Testing-local-changes)
 - [Debugging projects in IntelliJ IDEA](Debugging-projects-in-IntelliJ-IDEA)
-- [Integrating with GitHub Actions](Integrating-with-GitHub-Actions)
 
-## Reference projects that use the wrapper
+## Reference projects that use the SDK
+- [release-integration-template-go](https://github.com/digital-ai/release-integration-template-go)
 - [release-k8s-integration](https://github.com/digital-ai/release-k8s-integration)
 - [release-argocd-integration](https://github.com/digital-ai/release-argocd-integration)
 - [release-deploy-integration](https://github.com/digital-ai/release-deploy-integration)
