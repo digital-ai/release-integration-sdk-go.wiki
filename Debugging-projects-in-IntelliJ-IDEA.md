@@ -4,15 +4,39 @@ Follow these instructions to be able to run and debug SDK and plugin projects lo
 ## Create the input file
 Create an input.json file that maps your task properties from synthetic.xml.
 
-For example, if the task is defined in synthetic as
+For example, if the task is defined in `type-definitions.yaml` as
+
 ```
-<type type="container.HelloTask" extends="xlrelease.ContainerTask">
+types:
+  container.HelloTask:
+    extends: xlrelease.ContainerTask
+    virtual: true
+
+    hidden-properties:
+      image:
+        default: "@registry.url@/@registry.org@/@project.name@:@project.version@" 
+        transient: true
+      iconLocation: test.png
+      taskColor: "#667385"
+
+    input-properties:
+      username:
+        kind: string
+
+    output-properties:
+      message:
+        kind: string
+```
+
+or in `synthetic.xml` as
+```
+<type type="container.HelloTask" extends="xlrelease.ContainerTask" virtual="true">
     <!-- task UI properties -->
-    <property name="iconLocation" default="k8s/kubectl-logo-small.png" hidden="true"/>
+    <property name="iconLocation" default="test.png" hidden="true"/>
+    <property name="taskColor" default="#667385" hidden="true"/>
 
     <!-- container image - location of the task logic -->
     <property name="image" required="true" hidden="true" default="@registry.url@/@registry.org@/@project.name@:@project.version@" />
-    <property name="registryUrl" required="true" hidden="true" default="@registry.url@" />
 
     <!-- task properties -->
     <property name="username" kind="string" category="input" />
