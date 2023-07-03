@@ -2,6 +2,10 @@
 
 Here you can find internal documentation about the go release integration SDK.
 
+## Setup
+- [Import integration SDK](Import-integration-SDK)
+
+
 ## Features
 - [Commands](Commands)
 - [Runner](Runner)
