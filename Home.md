@@ -2,13 +2,12 @@
 
 Here you can find internal documentation about the go release integration SDK.
 
-## Importing
-- [Importing SDK module](Importing-SDK-module)
-
 ## Features
 - [Commands](Commands)
 - [Runner](Runner)
 - [Mask sensitive log data](Mask-sensitive-log-data)
+- [Release API](Release-API)
+
 
 ## Development
 - [Testing local changes](Testing-local-changes)
