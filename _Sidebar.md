@@ -1,12 +1,10 @@
 # Release integration SDK Go Wiki
 
-## Importing
-- [Importing SDK module](Importing-SDK-module)
-
 ## Features
 - [Commands](Commands)
 - [Runner](Runner)
 - [Mask sensitive log data](Mask-sensitive-log-data)
+- [Release API](Release-API)
 
 ## Development
 - [Testing local changes](Testing-local-changes)
