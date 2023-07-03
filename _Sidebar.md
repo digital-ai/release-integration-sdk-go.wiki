@@ -1,5 +1,8 @@
 # Release integration SDK Go Wiki
 
+## Setup
+- [Import integration SDK](Import-integration-SDK)
+
 ## Features
 - [Commands](Commands)
 - [Runner](Runner)
