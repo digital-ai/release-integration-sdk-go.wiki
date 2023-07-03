@@ -1,4 +1,3 @@
-## Release API 
 Since the release-integration-sdk-go has support for calling Release public API, plugins can consume them.
 
 Client files are generated with command:
