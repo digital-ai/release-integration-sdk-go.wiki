@@ -18,27 +18,54 @@ The `CommandExecutor` interface is part of the command definition and each indiv
 
 ## Defining commands
 Each command should have:
-* Command definition in `synthetic.xml`
+* Command definition in  `type-definitions.yaml` or `synthetic.xml`
 * Go struct representing the command
 * Implement the `CommandExecutor` interface
 
 ### Command definition
-Command is a CI defined in synthetic.xml that extends the `xlrelease.ContainerTask`.
+Command is a CI defined in `type-definitions.yaml` or in `synthetic.xml` that extends the `xlrelease.ContainerTask`.
+- `type-definitions.yaml`
+
 ```
-<type type="container.ExampleCommand" extends="xlrelease.ContainerTask">
+types:
+  container.ExampleCommand:
+    extends: xlrelease.ContainerTask
+    virtual: true
+
+    hidden-properties:
+      image:
+        default: "@registry.url@/@registry.org@/@project.name@:@project.version@" 
+        transient: true
+      iconLocation: test.png
+
+    input-properties:
+      input1:
+        kind: string
+      input2:
+        kind: string
+
+    output-properties:
+      output1:
+        kind: integer
+      output2:
+        kind: string
+```
+
+- `synthetic.xml`
+```
+<type type="container.ExampleCommand" extends="xlrelease.ContainerTask" virtual="true">
     <!-- task UI properties -->
-    <property name="iconLocation" default="k8s/kubectl-logo-small.png" hidden="true"/>
+    <property name="iconLocation" default="test.png" hidden="true"/>
 
     <!-- container image - location of the task logic -->
-    <property name="image" required="true" hidden="true" default="@registry.url@/@registry.org@/@project.name@:@project.version@" />
-    <property name="registryUrl" required="true" hidden="true" default="@registry.url@" />
+    <property name="image" hidden="true" default="@registry.url@/@registry.org@/@project.name@:@project.version@" transient="true" />
 
     <!-- task input properties -->
     <property name="input1" kind="string" category="input" />
     <property name="input2" kind="string" category="input" />
     
     <!-- task output properties -->
-    <property name="output1" kind="map_string_string" category="output" />
+    <property name="output1" kind="integer" category="output" />
     <property name="output2" kind="string" category="output" />
 </type>
 ```
@@ -57,11 +84,19 @@ type ExampleCommand struct {
 The `CommandExecutor` is an interface that each individual command must implement.
 ```
 type CommandExecutor interface {
-    FetchResult() (json.RawMessage, bool, error)
+	FetchResult() (*task.Result, error)
 }
 ```
 It has one method `FetchResult()`, this is where the command execution logic is defined. 
-The return type is a raw json message, a bool telling if the output of this command should be masked, and an error.
+The return type is a `task.Result` and an error.
+
+Example `FetchResult()` implementation:
+
+```
+func (command *ExampleCommand) FetchResult() (*task.Result, error) {
+	return task.NewResult().Int("output1", 1).String("output2", "hello"), nil
+}
+```
 
 
 ## Executing commands
