@@ -22,3 +22,4 @@ Here you can find internal documentation about the go release integration SDK.
 - [release-k8s-integration](https://github.com/digital-ai/release-k8s-integration)
 - [release-argocd-integration](https://github.com/digital-ai/release-argocd-integration)
 - [release-deploy-integration](https://github.com/digital-ai/release-deploy-integration)
+- [release-fluxcd-integration](https://github.com/digital-ai/release-fluxcd-integration)
